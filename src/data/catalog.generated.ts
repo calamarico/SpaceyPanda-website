@@ -26,6 +26,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Eden Rune Studios",
     "tracks": [
       {
         "id": "25OuU2I0kMlIDCjWes7Wd6",
@@ -66,6 +67,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Zero Gravity Records",
     "tracks": [
       {
         "id": "1yTjM1nBZeRdO55x1BS4ka",
@@ -106,6 +108,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "2YdosxKnYLsFpcbWIq547W",
@@ -151,6 +154,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "1Bu05RcOQ9UZKVnCqX31Jo",
@@ -191,6 +195,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "2wqvuINLnbhibpqvj0WjM4",
@@ -226,6 +231,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Zero Gravity Records",
     "tracks": [
       {
         "id": "1z3uUyoY0aZ3lRZIh3LJmY",
@@ -266,6 +272,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "7zU7dIDO2MzxgsjhNCXoTP",
@@ -301,6 +308,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "adrianbluh records",
     "tracks": [
       {
         "id": "2kBPPvBAygqXfsSOkJUEA1",
@@ -341,6 +349,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "178xfLlieyMM28TdEb0odn",
@@ -376,6 +385,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "BuyOur Records",
     "tracks": [
       {
         "id": "7JaQHHiTUZi8WRyXHqy6sQ",
@@ -421,6 +431,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "4ToYgHnPZfQfP2pT5WvvXA",
@@ -466,6 +477,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Zero Gravity Records",
     "tracks": [
       {
         "id": "6mbCITtVcXi7LOffngvjWv",
@@ -516,6 +528,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "5zMXKtJRyUSRau2XDh1twi",
@@ -636,6 +649,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Zero Gravity Records",
     "tracks": [
       {
         "id": "169aLGl5yZu2at4Esj8b06",
@@ -676,6 +690,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "5c89xTNtSuJyeHIagVgdTv",
@@ -721,6 +736,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Vintage Vibration Music",
     "tracks": [
       {
         "id": "2im3Xkf5m9OLYyCPyayUri",
@@ -766,6 +782,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "7i1W04EoEsdGxYb4lALDjs",
@@ -811,6 +828,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "42E0m2hXkVLPmJ97ajBxfn",
@@ -856,6 +874,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "6e7lEsvTxoDqG256MSq67x",
@@ -896,6 +915,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "0PDTHnsNegcraQ09zV3XXj",
@@ -936,6 +956,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "083G6NbunmL9ohVcTNSaiT",
@@ -1001,6 +1022,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "5Jh0zlSM1MWopXWPvSAT5M",
@@ -1041,6 +1063,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "6fNLj6BiAsyI509dyID0mv",
@@ -1076,6 +1099,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "3xNGvxWlMZnHC4MuleUGME",
@@ -1121,6 +1145,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "1E0lTbpDILWV7PSLCm88MO",
@@ -1266,6 +1291,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "5xVaMs8opr8tUeVA7JE3Af",
@@ -1306,6 +1332,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "2UD8pSvGx3TsiwCTkgiDLl",
@@ -1346,6 +1373,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "43DjLmWbOxyqfLgSKGu3Bz",
@@ -1386,6 +1414,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Vintage Vibration Music",
     "tracks": [
       {
         "id": "5zo8dxIeXnCtx4GKDnsvSY",
@@ -1431,6 +1460,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "4EHiOQzbyHY5a7Dc34XE2x",
@@ -1471,6 +1501,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "1doN4sw7NEYG67dIKrYbGb",
@@ -1506,6 +1537,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "4zNopFs3ZXmBH6IFtRCbRE",
@@ -1546,6 +1578,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "3p3khNCgIEwArr376vWQNV",
@@ -1586,6 +1619,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "1GO2I6LZna98Ug6LbQ96fR",
@@ -1621,6 +1655,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "5WT47d1NveD5846daU0yGW",
@@ -1656,6 +1691,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "6unfUl4pfrjyoWZgCanTCR",
@@ -1706,6 +1742,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Vintage Vibration Music",
     "tracks": [
       {
         "id": "0akQf2voLbQfNiAwHtwN4q",
@@ -1746,6 +1783,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "6pH6H3jwzxtFsXH0325RTe",
@@ -1781,6 +1819,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "6pEoyLn7THsjqcDBQuAzym",
@@ -1821,6 +1860,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "3Eha1SUXbzKrOd5GhmoD3j",
@@ -1856,6 +1896,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "Mago, Spacey Panda",
     "tracks": [
       {
         "id": "2ZiT0Lhk799ZXU1bVR1Wxc",
@@ -1901,6 +1942,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "6rEznZFuI8IBDrqw8TC12F",
@@ -1941,6 +1983,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "adrianbluh records",
     "tracks": [
       {
         "id": "3O5p0nWswTnYjW2zkHYbpZ",
@@ -1986,6 +2029,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Beta-Time Records",
     "tracks": [
       {
         "id": "20LZXAQW3YNNJ4v8gMfhjX",
@@ -2026,6 +2070,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "5KSCV1L4UlPCWRm8LcSDKT",
@@ -2066,6 +2111,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "7niJyE4PEceOhFZdtMXdQD",
@@ -2101,6 +2147,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "4TtDD6IRYz4h4wMV8puddT",
@@ -2141,6 +2188,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "Loydwick Music",
     "tracks": [
       {
         "id": "4bm59ghNOTQLHa7k2FdRFS",
@@ -2191,6 +2239,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "Vintage Vibration Music",
     "tracks": [
       {
         "id": "00dZmjOSYd7no0DciMo4eC",
@@ -2231,6 +2280,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "1T1TRrU8QZbICx6qPEPsfn",
@@ -2266,6 +2316,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "2nJpHeDL0Q0u6SWkbJ2iiH",
@@ -2306,6 +2357,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "6lugfr7SeQH4WosmRVH8fd",
@@ -2341,6 +2393,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": false,
+    "label": "Loydwick Music",
     "tracks": [
       {
         "id": "4wqMjbFMhAna8CNP1pDt6i",
@@ -2381,6 +2434,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "6QOUbyS5hJt8NMTuq5dgfC",
@@ -2426,6 +2480,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "5SLDL2dzmNG1cfvphNRIeC",
@@ -2466,6 +2521,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "7fnlNsCCX4ANynNSK14iOn",
@@ -2501,6 +2557,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "57bShXTTfst6xCfg263uyo",
@@ -2536,6 +2593,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "4d8TBkbSAphrqdEZsRXjHV",
@@ -2571,6 +2629,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "7cqnbft3122VJk5AukGrtw",
@@ -2606,6 +2665,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "0n8jmwbS7BekFLxen6TObn",
@@ -2641,6 +2701,7 @@ export const releases: Release[] = [
       }
     ],
     "isPrimaryArtist": true,
+    "label": "6001864 Records DK",
     "tracks": [
       {
         "id": "1CLAoMpO7MWaAX4PC4LZQQ",
