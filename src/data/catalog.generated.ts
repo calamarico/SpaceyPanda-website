@@ -5,6 +5,51 @@ import type { Release } from "./catalog";
 
 export const releases: Release[] = [
   {
+    "id": "2VwYLZe5ZlaysAvjIQmdJi",
+    "name": "Beyond (Rune Sage Music Remix)",
+    "type": "SINGLE",
+    "date": "2026-11-19",
+    "datePrecision": "DAY",
+    "trackCount": 1,
+    "coverArt": "https://i.scdn.co/image/ab67616d0000b273301f0ab4555069394be0f749",
+    "spotifyUrl": "https://open.spotify.com/album/2VwYLZe5ZlaysAvjIQmdJi",
+    "artists": [
+      {
+        "id": "5XPqo8CFovDIu4bbfoaxRd",
+        "name": "Spacey Panda",
+        "spotifyUrl": "https://open.spotify.com/artist/5XPqo8CFovDIu4bbfoaxRd"
+      },
+      {
+        "id": "2GEy3ecnahZXZQeI92T5N5",
+        "name": "Rune Sage",
+        "spotifyUrl": "https://open.spotify.com/artist/2GEy3ecnahZXZQeI92T5N5"
+      }
+    ],
+    "isPrimaryArtist": true,
+    "tracks": [
+      {
+        "id": "25OuU2I0kMlIDCjWes7Wd6",
+        "name": "Beyond - Rune Sage Music Remix",
+        "trackNumber": 1,
+        "durationMs": 359235,
+        "spotifyUrl": "https://open.spotify.com/track/25OuU2I0kMlIDCjWes7Wd6",
+        "artists": [
+          {
+            "id": "5XPqo8CFovDIu4bbfoaxRd",
+            "name": "Spacey Panda",
+            "spotifyUrl": "https://open.spotify.com/artist/5XPqo8CFovDIu4bbfoaxRd"
+          },
+          {
+            "id": "2GEy3ecnahZXZQeI92T5N5",
+            "name": "Rune Sage",
+            "spotifyUrl": "https://open.spotify.com/artist/2GEy3ecnahZXZQeI92T5N5"
+          }
+        ],
+        "isCollab": true
+      }
+    ]
+  },
+  {
     "id": "0xup3mpQaWbXEIv9koHKYO",
     "name": "Marsh Monster",
     "type": "SINGLE",
